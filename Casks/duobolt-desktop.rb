@@ -1,6 +1,6 @@
 cask "duobolt-desktop" do
-  version "2.3.5"
-  sha256 "c4a82c8d3d61ebe28d5f13632e6ed688c19fad4612df02305f8ecfc796cc9bd9"
+  version "2.4.0"
+  sha256 "58c342e386b78e22a1eb0ae5d2d971e991a8cee2c1328dcd785bc63134c7b997"
 
   url "https://duobolt.app/dl/macos/#{version}"
   name "DuoBolt"
